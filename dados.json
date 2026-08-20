@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "jogo": " Pokemon Platinum",
+    "genero": "aventura e estratégia",
+    "ano": 2008
+  },
+  {
+    "id": 2,
+    "jogo": "Pokemon Fire Red",
+    "genero": "aventura e estratégia",
+    "ano": 2004
+  }
+]
